@@ -1,23 +1,43 @@
+---
+import { createInitialModeExpression } from 'mode-watcher';
+import '../styles/rollbook.css';
+import ThemeToggle from '../components/ThemeToggle.svelte';
+
+interface Props {
+	title: string;
+	description: string;
+}
+
+const { title, description } = Astro.props;
+const modeStorageKey = 'rollbook-theme';
+const initialThemeScript = createInitialModeExpression({ modeStorageKey });
+---
+
 <!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="text-scale" content="scale" />
+		<meta name="description" content={description} />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>{title}</title>
+		<script is:inline set:html={initialThemeScript}></script>
 	</head>
 	<body>
-		<slot />
+		<div class="flex min-h-screen flex-col">
+			<header class="sticky top-0 z-40 border-b bg-background">
+				<div class="mx-auto flex min-h-18 max-w-6xl items-center justify-between gap-3 px-5 py-3 sm:px-6">
+					<nav aria-label="Main navigation">
+						<a class="text-xl font-bold tracking-[-0.06em]" href="/">rollbook<span class="text-muted-foreground">.</span></a>
+					</nav>
+					<ThemeToggle client:load {modeStorageKey} />
+				</div>
+			</header>
+
+			<main class="mx-auto w-full max-w-6xl flex-1 px-5 sm:px-6">
+				<slot />
+			</main>
+		</div>
 	</body>
 </html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>

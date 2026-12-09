@@ -8,10 +8,27 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "check": "astro check && svelte-check --tsconfig ./tsconfig.json",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.14"
+    "@astrojs/svelte": "^9.1.6",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@lucide/svelte": "^1.89.0",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "astro": "^7.4.14",
+    "cn": "^0.5.2",
+    "mode-watcher": "^1.1.0",
+    "svelte": "^5.60.2",
+    "tailwind-variants": "^3.3.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.3.5",
+    "svelte-check": "^4.7.9",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
   }
 }

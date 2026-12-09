@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Open Guard Game",
+  "description": "Explore how to maintain and break connections in open guard.",
+  "tags": ["Continuous", "Open Guard", "Guard Retention"],
+  "publishedAt": "2026-12-09T00:00:00Z",
+  "source": {
+    "name": "Foundations at Standard Jiu-Jitsu",
+    "url": "https://www.youtube.com/watch?v=V4QtQTRwwD0"
+  },
+  "instructions": [
+    {
+      "name": "Top Player",
+      "startingCondition": "Standing disconnected from your partner near their feet.",
+      "tasks": "Use your hands to keep your partner's connections broken and your feet free.",
+      "constraints": "Stay as close to your partner as possible."
+    },
+    {
+      "name": "Bottom Player",
+      "startingCondition": "Lying on your back with your knees retracted to your chest and elbows near your knees.",
+      "tasks": "Make and maintain connections to the inside of your partner's legs using your hands and feet. Place both feet between your partner's legs and both hands on their legs. Retain this position as long as possible.",
+      "constraints": "No sweeps allowed."
+    }
+  ]
+}

@@ -1,46 +1,24 @@
-# Astro Starter Kit: Basics
+# Rollbook
+
+A static Astro site for sharing Brazilian Jiu-Jitsu training games, with Svelte components for the homepage and game card. No accounts or database are required.
 
 ```sh
-pnpm create astro@latest -- --template basics
+pnpm install
+pnpm astro dev --background
+pnpm check
+pnpm build
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Use `pnpm astro dev status`, `pnpm astro dev logs`, and `pnpm astro dev stop` to manage the dev server. The production build is written to `dist/`.
 
-## 🚀 Project Structure
+## Game Data
 
-Inside of your Astro project, you'll see the following folders and files:
+The homepage reads its example from [`src/data/games/open-guard-game.json`](src/data/games/open-guard-game.json). Use it as a template and save each game as its own lowercase, hyphenated JSON file in `src/data/games/`.
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+- Every game needs a `title`, `description`, `publishedAt` timestamp in UTC (e.g. `2026-12-09T14:30:00Z`), and at least one entry in `instructions`. The `tags` and `source` are optional. Tags are an array of distinct, non-blank strings, displayed as written.
+- A source can be plain text, such as `"source": "Notes from open mat"`, or an object with a `name` and an absolute HTTPS `url` that a browser can parse.
+- Each instruction needs a `name`, `startingCondition`, and `tasks`. Omit `winConditions` or `constraints` when they don't apply. Instructions are displayed in array order. All game text is plain text.
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+[`schemas/game.schema.json`](schemas/game.schema.json) is the checked-in JSON Schema (Draft 2020-12). Keep the `$schema` reference from the example in new game files for editor autocomplete; no Astro-generated schema is needed. Astro uses [`validateGameJson`](src/data/game-json-validation.ts) to validate against the same file at build time. The validator can also be used independently after parsing a submission; it does not fetch schema URLs from game data.
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+The public games list and individual game pages are not implemented yet. Adding more JSON files does not create new pages.

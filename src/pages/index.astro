@@ -1,11 +1,14 @@
 ---
-import Welcome from '../components/Welcome.astro';
+import { getEntry } from 'astro:content';
+import HomePage from '../components/HomePage.svelte';
 import Layout from '../layouts/Layout.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const example = await getEntry('games', 'open-guard-game');
 ---
 
-<Layout>
-	<Welcome />
+<Layout
+	title="Training games worth sharing · Rollbook"
+	description="Learn how to set up a Brazilian Jiu-Jitsu training game and try an open guard example with a partner."
+>
+	<HomePage exampleGame={example?.data} />
 </Layout>
