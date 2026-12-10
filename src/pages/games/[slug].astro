@@ -1,0 +1,26 @@
+---
+import GameInstructions from '../../components/GameInstructions.svelte';
+import GameTags from '../../components/GameTags.svelte';
+import { getGameStaticPaths } from '../../data/game-static-paths';
+import Layout from '../../layouts/Layout.astro';
+
+/** Generate one static HTML page per game. */
+export const getStaticPaths = getGameStaticPaths;
+
+const { game } = Astro.props;
+---
+
+<Layout title={`${game.title} · Rollbook`} description={game.description}>
+	<article class="max-w-4xl pt-5 pb-12 sm:pt-6 sm:pb-16">
+		<header class="mb-10 wrap-anywhere sm:mb-12">
+			<h1 class="text-4xl leading-[1.08] font-semibold tracking-[-0.065em] sm:text-6xl">{game.title}</h1>
+			<p class="mt-4 max-w-2xl text-lg leading-relaxed whitespace-pre-line text-muted-foreground">{game.description}</p>
+			{game.tags?.length ? <div class="mt-5"><GameTags tags={game.tags} /></div> : null}
+		</header>
+
+		<section aria-labelledby="how-to-play">
+			<h2 id="how-to-play" class="text-2xl font-semibold tracking-tight">How to play</h2>
+			<GameInstructions instructions={game.instructions} source={game.source} />
+		</section>
+	</article>
+</Layout>

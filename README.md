@@ -1,6 +1,6 @@
 # Rollbook
 
-A static Astro site for sharing Brazilian Jiu-Jitsu training games, with Svelte components for the homepage and game card. No accounts or database are required.
+A static Astro site for sharing Brazilian Jiu-Jitsu training games, with Svelte components for the homepage and game details. No accounts or database are required.
 
 ```sh
 pnpm install
@@ -21,4 +21,10 @@ The homepage reads its example from [`src/data/games/open-guard-game.json`](src/
 
 [`schemas/game.schema.json`](schemas/game.schema.json) is the checked-in JSON Schema (Draft 2020-12). Keep the `$schema` reference from the example in new game files for editor autocomplete; no Astro-generated schema is needed. Astro uses [`validateGameJson`](src/data/game-json-validation.ts) to validate against the same file at build time. The validator can also be used independently after parsing a submission; it does not fetch schema URLs from game data.
 
-The public games list and individual game pages are not implemented yet. Adding more JSON files does not create new pages.
+Each game gets three URLs at build time, all based on the filename without `.json`. For example:
+
+- `/games/open-guard-game/` — game page
+- `/games/open-guard-game.json` — validated JSON without the repository-local `$schema` hint
+- `/games/open-guard-game.md` — raw Markdown with the game details and instructions
+
+Use the `.json` and `.md` URLs without a trailing slash. A public game catalogue is not implemented yet.
