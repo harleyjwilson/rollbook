@@ -9,6 +9,7 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
+const isCatalogueIndex = /^\/games\/?$/.test(Astro.url.pathname);
 const modeStorageKey = 'rollbook-theme';
 const initialThemeScript = createInitialModeExpression({ modeStorageKey });
 ---
@@ -28,10 +29,17 @@ const initialThemeScript = createInitialModeExpression({ modeStorageKey });
 		<div class="flex min-h-screen flex-col">
 			<header class="sticky top-0 z-40 border-b bg-background">
 				<div class="mx-auto flex min-h-18 max-w-6xl items-center justify-between gap-3 px-5 py-3 sm:px-6">
-					<nav aria-label="Main navigation">
-						<a class="text-xl font-bold tracking-[-0.06em]" href="/">rollbook<span class="text-muted-foreground">.</span></a>
-					</nav>
-					<ThemeToggle client:load {modeStorageKey} />
+					<a class="text-xl font-bold tracking-[-0.06em]" href="/">rollbook<span class="text-muted-foreground">.</span></a>
+					<div class="flex items-center gap-3 sm:gap-4">
+						<nav aria-label="Main navigation">
+							<a
+								class="inline-flex min-h-9 items-center text-sm font-medium text-foreground underline-offset-4 hover:underline"
+								href="/games/"
+								aria-current={isCatalogueIndex ? 'page' : undefined}
+							>Games</a>
+						</nav>
+						<ThemeToggle client:load {modeStorageKey} />
+					</div>
 				</div>
 			</header>
 

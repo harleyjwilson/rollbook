@@ -28,5 +28,7 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Check Astro and Svelte
         run: pnpm check
+      - name: Run tests
+        run: pnpm test
       - name: Build Astro site and validate game data
         run: pnpm build
