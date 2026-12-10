@@ -6,6 +6,7 @@ A static Astro site for sharing Brazilian Jiu-Jitsu training games, with Svelte 
 pnpm install
 pnpm astro dev --background
 pnpm check
+pnpm test
 pnpm build
 ```
 
@@ -27,4 +28,6 @@ Each game gets three URLs at build time, all based on the filename without `.jso
 - `/games/open-guard-game.json` — validated JSON without the repository-local `$schema` hint
 - `/games/open-guard-game.md` — raw Markdown with the game details and instructions
 
-Use the `.json` and `.md` URLs without a trailing slash. A public game catalogue is not implemented yet.
+Use the `.json` and `.md` URLs without a trailing slash.
+
+The game catalogue at `/games/` lists all games newest first, 12 per page. Additional pages use URLs such as `/games/page/2/`.

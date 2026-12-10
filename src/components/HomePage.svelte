@@ -10,11 +10,12 @@
 <section class="max-w-4xl pt-5 pb-16 sm:pt-6 sm:pb-24">
 	<h1 class="text-4xl leading-[1.08] font-semibold tracking-[-0.065em] sm:text-6xl lg:text-7xl">Training games worth sharing</h1>
 	<p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">Give each player a goal, set a few rules, and let them find their own solutions against a partner who’s trying to solve a different problem. Rollbook starts with a Brazilian Jiu-Jitsu game you can try with a training partner.</p>
-	{#if exampleGame}
-		<div class="mt-8 flex flex-wrap gap-3">
-			<a class={buttonVariants({ variant: 'outline', size: 'lg' })} href="#example">See an example <ArrowRight size={16} aria-hidden="true" /></a>
-		</div>
-	{/if}
+	<div class="mt-8 flex flex-wrap gap-3">
+		<a class={buttonVariants({ size: 'lg' })} href="/games/">Browse games <ArrowRight size={16} aria-hidden="true" /></a>
+		{#if exampleGame}
+			<a class={buttonVariants({ variant: 'outline', size: 'lg' })} href="#example">See an example</a>
+		{/if}
+	</div>
 </section>
 
 <section id="how" class={['grid gap-10 border-t py-14 md:gap-16 md:py-20', exampleGame && 'md:grid-cols-[0.9fr_1.1fr]']}>
