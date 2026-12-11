@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Mat Compass",
+  "description": "A short movement break that works without a partner or a score.",
+  "publishedAt": "2026-11-30T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Solo Player",
+      "startingCondition": "Sit in the middle of a clear mat space with your hands resting lightly beside you.",
+      "tasks": "Turn until you face each wall in order. Repeat in the opposite direction, using a different hand or foot placement each time."
+    }
+  ]
+}

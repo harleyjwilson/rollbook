@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Stand Up to Reset",
+  "description": "Turn a little space in seated guard into a controlled stand and reset.",
+  "tags": ["No-Gi", "Open Guard", "Escape", "Footwork"],
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Seated Player",
+      "startingCondition": "Sit on the mat facing a partner who is standing beyond arm's reach.",
+      "tasks": "When your partner takes a step back, stand in a way that lets you keep facing them. Pause before sitting down for the next repetition.",
+      "winConditions": "Stand and hold a balanced stance for two breaths.",
+      "constraints": "Do not chase your partner once standing."
+    },
+    {
+      "name": "Distance Partner",
+      "startingCondition": "Stand a comfortable step beyond your partner's reach.",
+      "tasks": "Offer a clear step back at different moments so your partner can notice the space and stand.",
+      "constraints": "Stay out of reach while your partner is standing up."
+    }
+  ]
+}

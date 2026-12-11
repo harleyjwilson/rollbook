@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Knee-to-Elbow Check",
+  "description": "Find enough space to reconnect your knee and elbow from bottom side control.",
+  "tags": ["No-Gi", "Side Control", "Escape", "Frames"],
+  "publishedAt": "2026-11-28T12:00:00Z",
+  "source": "Rollbook sample game · Side-control escape warm-up",
+  "instructions": [
+    {
+      "name": "Space Maker",
+      "startingCondition": "Begin on your side under light side control.",
+      "tasks": "Move your hips away until you can bring your near knee toward your near elbow.",
+      "winConditions": "Touch knee to elbow and pause before resetting."
+    },
+    {
+      "name": "Top Guide",
+      "startingCondition": "Kneel next to your partner with most of your weight on the mat.",
+      "tasks": "Follow the first hip movement, then pause to give your partner a chance to reconnect."
+    }
+  ]
+}

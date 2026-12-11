@@ -1,12 +1,30 @@
-/** Use a second path segment for page numbers so numeric game slugs stay valid. */
-export function getCataloguePageSegment(page: number) {
+/** Number of games displayed per static browse or search results page. */
+export const GAMES_PER_CATALOGUE_PAGE = 12;
+
+/** Games on one page, with a one-based page number and a total across all pages. */
+export interface CataloguePage {
+	games: { url: string; title: string; description: string; tags: string[] }[];
+	totalGames: number;
+	currentPage: number;
+	pageCount: number;
+}
+
+/** Use two path segments for numbered browse pages so numeric game slugs still work. */
+export function getCatalogueBrowseSegment(page: number): string | undefined {
 	return page === 1 ? undefined : `page/${page}`;
 }
 
-/** Link to a catalogue page, using the unnumbered URL for page one. */
-export function getCataloguePageUrl(page: number) {
-	const segment = getCataloguePageSegment(page);
+/** Build a static browse link, using the unnumbered URL for page one. */
+export function getCatalogueBrowseUrl(page: number): string {
+	const segment = getCatalogueBrowseSegment(page);
 	return segment ? `/games/${segment}/` : '/games/';
+}
+
+/** Format the inclusive range of games on a nonempty page. */
+export function formatCatalogueGameRange({ currentPage, games }: CataloguePage): string {
+	const firstGame = (currentPage - 1) * GAMES_PER_CATALOGUE_PAGE + 1;
+	const lastGame = firstGame + games.length - 1;
+	return firstGame === lastGame ? String(firstGame) : `${firstGame}–${lastGame}`;
 }
 
 /** Show the first, last, and neighbouring page numbers; use an ellipsis only for gaps of two or more pages. */

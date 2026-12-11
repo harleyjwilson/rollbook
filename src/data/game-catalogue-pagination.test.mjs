@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { getCataloguePageNumbers, getCataloguePageSegment, getCataloguePageUrl } from './game-catalogue-pagination.ts';
+import { formatCatalogueGameRange, getCatalogueBrowseSegment, getCatalogueBrowseUrl, getCataloguePageNumbers } from './game-catalogue-pagination.ts';
 
 test('short catalogues show every page number', () => {
 	assert.deepEqual(getCataloguePageNumbers(2, 3), [1, 2, 3]);
@@ -17,9 +17,15 @@ test('pagination shows more neighbours near the beginning and end', () => {
 	assert.deepEqual(getCataloguePageNumbers(19, 19), [1, 'ellipsis', 15, 16, 17, 18, 19]);
 });
 
-test('catalogue links use the same page segments as the static routes', () => {
-	assert.equal(getCataloguePageSegment(1), undefined);
-	assert.equal(getCataloguePageUrl(1), '/games/');
-	assert.equal(getCataloguePageSegment(2), 'page/2');
-	assert.equal(getCataloguePageUrl(2), '/games/page/2/');
+test('static catalogue links use the same path segments as the browse routes', () => {
+	assert.equal(getCatalogueBrowseSegment(1), undefined);
+	assert.equal(getCatalogueBrowseUrl(1), '/games/');
+	assert.equal(getCatalogueBrowseSegment(2), 'page/2');
+	assert.equal(getCatalogueBrowseUrl(2), '/games/page/2/');
+});
+
+test('the game range is inclusive and uses a single number for a one-game page', () => {
+	const game = { url: '/games/example/', title: 'Example', description: 'An example game.', tags: [] };
+	assert.equal(formatCatalogueGameRange({ currentPage: 2, pageCount: 2, totalGames: 14, games: [game, game] }), '13–14');
+	assert.equal(formatCatalogueGameRange({ currentPage: 2, pageCount: 2, totalGames: 13, games: [game] }), '13');
 });

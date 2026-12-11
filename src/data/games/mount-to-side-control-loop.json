@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Mount to Side Control Loop",
+  "description": "A cooperative loop for making transitions without a sudden change in pressure.",
+  "tags": ["No-Gi", "Mount", "Side Control", "Transitions"],
+  "publishedAt": "2026-12-11T12:00:00Z",
+  "source": "Rollbook sample game · Position transitions",
+  "instructions": [
+    {
+      "name": "Top Partner",
+      "startingCondition": "Begin in light mount with your weight supported.",
+      "tasks": "Move to side control, pause, return to mount, and repeat on the other side. Check that your partner is ready before each move.",
+      "winConditions": "Finish one smooth loop on each side.",
+      "constraints": "No pinning pressure. Keep contact light so your partner can shift if needed."
+    },
+    {
+      "name": "Bottom Partner",
+      "startingCondition": "Lie on your back underneath a partner in light mount.",
+      "tasks": "Tell your partner where a transition feels smooth and call for a pause if you need more room."
+    }
+  ]
+}

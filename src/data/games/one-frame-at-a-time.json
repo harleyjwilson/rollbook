@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "One Frame at a Time",
+  "description": "Replace a lost guard frame without giving up your overall position.",
+  "tags": ["No-Gi", "Open Guard", "Guard Retention", "Frames"],
+  "publishedAt": "2026-12-13T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Guard Player",
+      "startingCondition": "Start on your back with a shin between you and a kneeling partner.",
+      "tasks": "When you lose a point of contact, find another comfortable place to frame before moving the rest of your body.",
+      "winConditions": "Replace two different frames in one round."
+    },
+    {
+      "name": "Moving Partner",
+      "startingCondition": "Kneel in front of your partner, staying off their legs.",
+      "tasks": "Change your angle one step at a time and pause after each change.",
+      "constraints": "Only change direction after your partner has had time to respond."
+    }
+  ]
+}

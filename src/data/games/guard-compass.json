@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Guard Compass",
+  "description": "Practice recovering your shin position against approaches from different directions.",
+  "tags": ["No-Gi", "Open Guard", "Guard Retention"],
+  "publishedAt": "2026-11-25T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Compass Player",
+      "startingCondition": "Lie on your back with your knees bent while your partner kneels near your feet.",
+      "tasks": "Turn your hips to put one shin between you and your partner each time they move to a new side.",
+      "constraints": "Move slowly enough to stop and reset together."
+    },
+    {
+      "name": "Guide",
+      "startingCondition": "Kneel just beyond your partner's feet.",
+      "tasks": "Move to the left, right, or center and pause at each spot so your partner can line up again."
+    }
+  ]
+}

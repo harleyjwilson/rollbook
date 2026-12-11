@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Mount Balance Clock",
+  "description": "Find a balanced mount as a partner shifts at a predictable pace.",
+  "tags": ["Beginner", "No-Gi", "Mount", "Positional Control"],
+  "publishedAt": "2026-11-26T12:00:00Z",
+  "source": {
+    "name": "Position scoring reference: Grappling Industries rules",
+    "url": "https://grapplingindustries.com/rules/"
+  },
+  "instructions": [
+    {
+      "name": "Mount Player",
+      "startingCondition": "Start in mount with your hands on the mat and your weight supported.",
+      "tasks": "As your partner gently shifts, move one hand at a time to keep your balance.",
+      "winConditions": "Stay centered through four shifts.",
+      "constraints": "Keep the pressure light and stop the round if either partner wants to reset."
+    },
+    {
+      "name": "Base Partner",
+      "startingCondition": "Lie on your back underneath mount with both feet on the mat.",
+      "tasks": "Call left or right, then make a small shift toward that side. Pause and repeat.",
+      "constraints": "No sudden bridges."
+    }
+  ]
+}

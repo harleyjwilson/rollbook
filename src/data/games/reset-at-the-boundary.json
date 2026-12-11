@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Reset at the Boundary",
+  "description": "Make stopping and restarting near the edge of the mat part of the drill.",
+  "tags": ["Beginner", "Standing", "Communication"],
+  "publishedAt": "2026-12-12T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Both Partners",
+      "startingCondition": "Choose a visible boundary well inside the clear area. Start facing each other in the center.",
+      "tasks": "Mirror your partner's steps. When either of you approaches the chosen boundary, say reset and walk back to the center together.",
+      "winConditions": "Catch three boundaries before either partner crosses the line.",
+      "constraints": "Keep it to footwork; no gripping or wrestling."
+    }
+  ]
+}

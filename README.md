@@ -30,4 +30,14 @@ Each game gets three URLs at build time, all based on the filename without `.jso
 
 Use the `.json` and `.md` URLs without a trailing slash.
 
-The game catalogue at `/games/` lists all games newest first, 12 per page. Additional pages use URLs such as `/games/page/2/`.
+## Game Catalogue and Search
+
+The catalogue at `/games/` shows 12 games per page. With JavaScript enabled, Pagefind handles search, tag filters, and pagination. An empty search lists all games newest first.
+
+Without JavaScript, the catalogue shows static pages in newest-first order. Use the pagination links to browse routes such as `/games/page/2/`. With JavaScript enabled, those routes open the corresponding Pagefind results page. Search and tag filters are available only with JavaScript.
+
+Search matches game titles, descriptions, tags, and instructions. A game must have **all** selected tags. If you also submit a text query, it must match the query too. Tag-only results are newest first; text results are ranked by relevance.
+
+Browse URLs such as `/games/?page=2` and filtered URLs such as `/games/?tag=Open+Guard&page=2` are shareable. Changing the query or tags starts at page one.
+
+`pnpm build` runs [Pagefind](https://pagefind.app/) after Astro and writes the index to `dist/pagefind/`. Only individual game pages are indexed. To try search locally, run `pnpm build` followed by `pnpm preview` and open `/games/`. The Astro dev server does not generate the index. Rebuild after editing game data to refresh search results.

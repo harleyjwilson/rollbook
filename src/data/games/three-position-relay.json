@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Three-Position Relay",
+  "description": "Review three familiar positions in one round without treating the transitions as a race.",
+  "tags": ["No-Gi", "Transitions", "Continuous", "Communication"],
+  "publishedAt": "2026-12-14T12:00:00Z",
+  "source": "Rollbook sample game · End-of-class review",
+  "instructions": [
+    {
+      "name": "Caller",
+      "startingCondition": "Agree on three comfortable positions with your partner before the round begins.",
+      "tasks": "Call one position, move there together, and pause before naming the next one. Swap roles after the third position.",
+      "winConditions": "Complete the full sequence without either player needing to rush.",
+      "constraints": "Keep the round cooperative and skip any position either player does not know."
+    },
+    {
+      "name": "Partner",
+      "startingCondition": "Begin in the first agreed position with the caller.",
+      "tasks": "Follow the calls and say when you are ready for the next transition.",
+      "constraints": "Request a reset if either partner feels off balance."
+    }
+  ]
+}

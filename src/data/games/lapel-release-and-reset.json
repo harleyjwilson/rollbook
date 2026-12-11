@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Lapel Release and Reset",
+  "description": "Practice letting go and regripping rather than holding on to a lost grip.",
+  "tags": ["Gi", "Grip Fighting", "Standing"],
+  "publishedAt": "2026-11-27T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Both Partners",
+      "startingCondition": "Face each other in gis. One partner starts with a light grip on the other's lapel below shoulder height.",
+      "tasks": "The gripper releases as their partner steps back. Both reset their stance, swap roles, and repeat on the opposite side.",
+      "constraints": "Do not tug the lapel or wrap fingers in fabric."
+    }
+  ]
+}

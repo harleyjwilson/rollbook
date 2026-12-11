@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Switch Sides on the Bell",
+  "description": "Practice moving around a partner without dropping your weight onto them.",
+  "tags": ["No-Gi", "Side Control", "Transitions"],
+  "publishedAt": "2026-12-08T12:00:00Z",
+  "source": "Rollbook sample game · Timed transitions",
+  "instructions": [
+    {
+      "name": "Moving Partner",
+      "startingCondition": "Start kneeling beside a partner who is lying flat. Set a timer to beep every ten seconds.",
+      "tasks": "At each beep, make a slow circle around your partner to the other side. Pause and check your base before the next beep.",
+      "winConditions": "Finish three changes of side with a steady pause each time.",
+      "constraints": "Leave space around the head and keep your weight on the mat."
+    }
+  ]
+}
