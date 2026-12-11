@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Collar and Sleeve Switch",
+  "description": "A gi-only open guard game about changing grips as a partner changes angle.",
+  "tags": ["Gi", "Open Guard", "Grip Fighting"],
+  "publishedAt": "2026-12-02T12:00:00Z",
+  "source": "Rollbook sample game · Gi open guard practice",
+  "instructions": [
+    {
+      "name": "Guard Player",
+      "startingCondition": "Sit facing your kneeling partner with a light collar grip and a sleeve grip on opposite sides.",
+      "tasks": "Release and switch both grips when your partner moves past your center line.",
+      "winConditions": "Complete a grip switch on each side while staying seated.",
+      "constraints": "No pulling on the collar and no fingers inside sleeve openings."
+    },
+    {
+      "name": "Partner",
+      "startingCondition": "Kneel facing your partner with your elbows loose.",
+      "tasks": "Step one knee to the side, pause for the grip switch, and return to the middle."
+    }
+  ]
+}

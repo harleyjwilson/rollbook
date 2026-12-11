@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Seated Square-Up",
+  "description": "Stay facing a circling partner without getting up from seated guard.",
+  "tags": ["Beginner", "No-Gi", "Open Guard", "Guard Retention"],
+  "publishedAt": "2026-11-20T12:00:00Z",
+  "source": "Rollbook sample game · Seated guard warm-up",
+  "instructions": [
+    {
+      "name": "Seated Player",
+      "startingCondition": "Sit upright with your knees bent while your partner stands an arm's length in front of you.",
+      "tasks": "Turn to keep both knees pointing toward your partner as they circle.",
+      "winConditions": "Stay facing your partner for a full 20-second round.",
+      "constraints": "Keep one hip on the mat. No grips."
+    },
+    {
+      "name": "Circling Player",
+      "startingCondition": "Stand just outside the seated player's reach.",
+      "tasks": "Walk in either direction and try to reach the outside of a hip.",
+      "winConditions": "Pause beside either hip before your partner squares up.",
+      "constraints": "Walk only. Do not step over your partner's legs."
+    }
+  ]
+}

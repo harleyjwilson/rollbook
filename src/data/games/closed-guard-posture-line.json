@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Closed Guard Posture Line",
+  "description": "Notice how seated posture changes as a partner moves their hips in closed guard.",
+  "tags": ["Gi", "Closed Guard", "Positional Control"],
+  "publishedAt": "2026-12-09T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Posture Player",
+      "startingCondition": "Kneel upright in your partner's closed guard with hands resting lightly on your own thighs.",
+      "tasks": "Keep your shoulders over your hips as your partner makes small side-to-side adjustments.",
+      "winConditions": "Stay centered through three adjustments without posting a hand."
+    },
+    {
+      "name": "Guard Partner",
+      "startingCondition": "Lie on your back with your guard loosely closed.",
+      "tasks": "Move your hips a little to one side at a time and pause after each move.",
+      "constraints": "Do not pull on the head or squeeze with your legs."
+    }
+  ]
+}

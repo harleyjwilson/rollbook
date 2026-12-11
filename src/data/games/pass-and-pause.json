@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Pass and Pause",
+  "description": "Slow down at the end of a guard pass and check whether your position is stable.",
+  "tags": ["No-Gi", "Passing", "Open Guard", "Scoring"],
+  "publishedAt": "2026-12-05T12:00:00Z",
+  "source": {
+    "name": "Position scoring reference: Grappling Industries rules",
+    "url": "https://grapplingindustries.com/rules/"
+  },
+  "instructions": [
+    {
+      "name": "Passer",
+      "startingCondition": "Kneel facing a partner in open guard.",
+      "tasks": "Work around the legs at an agreed pace. Once you are beside your partner, take one breath before moving again.",
+      "winConditions": "Finish the breath without needing to change your base.",
+      "constraints": "Keep your weight supported and avoid forcing the legs aside."
+    },
+    {
+      "name": "Guard Player",
+      "startingCondition": "Lie on your back with both knees bent and your partner in front of you.",
+      "tasks": "Try to return a shin between you and your partner before they finish the pause.",
+      "winConditions": "Recover a shin position that both partners recognize as open guard."
+    }
+  ]
+}

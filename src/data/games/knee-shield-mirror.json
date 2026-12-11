@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Knee Shield Mirror",
+  "description": "Repeat the same half-guard setup on both sides and compare how they feel.",
+  "tags": ["Beginner", "No-Gi", "Half Guard", "Frames"],
+  "publishedAt": "2026-12-07T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Practice Partner",
+      "startingCondition": "Start on either side in a relaxed knee-shield position with a cooperative kneeling partner.",
+      "tasks": "Pause to identify your main points of contact. Reset on the other side and check whether you can find them again."
+    }
+  ]
+}

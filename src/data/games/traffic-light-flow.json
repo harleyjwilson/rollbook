@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Traffic Light Flow",
+  "description": "A cooperative round for agreeing on pace and practicing a clean stop.",
+  "tags": ["Beginner", "No-Gi", "Continuous", "Communication"],
+  "publishedAt": "2026-12-06T12:00:00Z",
+  "source": "Rollbook sample game · Cooperative partner warm-up",
+  "instructions": [
+    {
+      "name": "Both Partners",
+      "startingCondition": "Choose a familiar seated or kneeling starting position. Agree that green means move, yellow means slow down, and red means stop.",
+      "tasks": "Move through positions you both know. Either partner can call a color at any time. After a stop, check in before restarting.",
+      "constraints": "Keep this cooperative. Do not use submissions or surprise changes of pace."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Inside Hand Trade",
+  "description": "A standing game that rewards changing sides instead of squeezing harder.",
+  "tags": ["No-Gi", "Grip Fighting", "Standing", "Continuous"],
+  "publishedAt": "2026-11-24T12:00:00Z",
+  "source": "Rollbook sample game · Partner hand-fighting warm-up",
+  "instructions": [
+    {
+      "name": "Both Partners",
+      "startingCondition": "Stand facing each other with open hands and relaxed elbows.",
+      "tasks": "Lightly touch the inside of either forearm with an open hand, release, then look for the other side. Let your partner do the same.",
+      "winConditions": "Make three alternating touches before your partner does.",
+      "constraints": "No grabs, shoves, or attempts to move your partner to the mat."
+    }
+  ]
+}

@@ -11,11 +11,16 @@ const { game } = Astro.props;
 ---
 
 <Layout title={`${game.title} · Rollbook`} description={game.description}>
-	<article class="max-w-4xl pt-5 pb-12 sm:pt-6 sm:pb-16">
+	<article
+		data-pagefind-body
+		data-pagefind-sort="published[data-published-at]"
+		data-published-at={new Date(game.publishedAt).toISOString()}
+		class="max-w-4xl pt-5 pb-12 sm:pt-6 sm:pb-16"
+	>
 		<header class="mb-10 wrap-anywhere sm:mb-12">
 			<h1 class="text-4xl leading-[1.08] font-semibold tracking-[-0.065em] sm:text-6xl">{game.title}</h1>
-			<p class="mt-4 max-w-2xl text-lg leading-relaxed whitespace-pre-line text-muted-foreground">{game.description}</p>
-			{game.tags?.length ? <div class="mt-5"><GameTags tags={game.tags} /></div> : null}
+			<p data-pagefind-meta="description" class="mt-4 max-w-2xl text-lg leading-relaxed whitespace-pre-line text-muted-foreground">{game.description}</p>
+			{game.tags?.length ? <div class="mt-5"><GameTags tags={game.tags} indexForSearch /></div> : null}
 		</header>
 
 		<section aria-labelledby="how-to-play">

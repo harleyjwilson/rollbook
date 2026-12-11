@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Three-Count Side Control",
+  "description": "Distinguish between arriving at side control and holding a stable position.",
+  "tags": ["No-Gi", "Side Control", "Positional Control", "Scoring"],
+  "publishedAt": "2026-11-23T12:00:00Z",
+  "source": {
+    "name": "Position scoring reference: IBJJF Rules Book",
+    "url": "https://ibjjf.com/books-videos"
+  },
+  "instructions": [
+    {
+      "name": "Top Player",
+      "startingCondition": "Start beside your partner in light side control.",
+      "tasks": "Adjust your base as your partner turns and count aloud once you can pause comfortably.",
+      "winConditions": "Finish a slow three-count without losing the position.",
+      "constraints": "Support your own weight. Keep pressure off the head and neck."
+    },
+    {
+      "name": "Bottom Player",
+      "startingCondition": "Lie on your back with your elbows loose beside your ribs.",
+      "tasks": "Try to turn onto your side or bring a knee between you and your partner.",
+      "winConditions": "Make enough space to get one knee between you before the count finishes."
+    }
+  ]
+}

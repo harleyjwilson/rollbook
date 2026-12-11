@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Quiet Feet",
+  "description": "A solo warm-up for noticing where your weight goes when you change direction.",
+  "tags": ["Beginner", "No-Gi", "Footwork"],
+  "publishedAt": "2026-11-21T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Solo Player",
+      "startingCondition": "Stand near the middle of a clear patch of mat with your weight on both feet.",
+      "tasks": "Take two quiet steps in each direction. Pause after each pair and notice whether you could change direction without shifting your feet first."
+    }
+  ]
+}

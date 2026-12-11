@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Two-Point Checkpoint",
+  "description": "Use a cooperative half-guard sweep to practice pausing before calling a score.",
+  "tags": ["No-Gi", "Half Guard", "Sweeps", "Scoring"],
+  "publishedAt": "2026-12-01T12:00:00Z",
+  "source": {
+    "name": "Position scoring reference: IBJJF Rules Book",
+    "url": "https://ibjjf.com/books-videos"
+  },
+  "instructions": [
+    {
+      "name": "Starting Bottom Player",
+      "startingCondition": "Begin in side-lying half guard with a cooperative kneeling partner.",
+      "tasks": "Work through a controlled sweep you both know, then settle on top without rushing into a pass.",
+      "winConditions": "Pause safely on top and call your training score together.",
+      "constraints": "Choose the sweep before starting and keep all movement slow."
+    },
+    {
+      "name": "Starting Top Player",
+      "startingCondition": "Begin on your knees in your partner's half guard.",
+      "tasks": "Follow the agreed movement and let your partner land in a stable position before you both reset."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Back Control Hand Check",
+  "description": "Use hand touches to track orientation during a seated back-control drill.",
+  "tags": ["No-Gi", "Back Control", "Positional Control"],
+  "publishedAt": "2026-12-03T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Rear Partner",
+      "startingCondition": "Sit behind your partner with your hands on your own thighs.",
+      "tasks": "As your partner turns, try to stay behind them and touch one of their hands with an open palm.",
+      "constraints": "Do not clasp your hands or reach across the neck."
+    },
+    {
+      "name": "Front Partner",
+      "startingCondition": "Sit in front of your partner with hands resting on your own knees.",
+      "tasks": "Turn slowly to face the other person. Pause each time you look over a shoulder.",
+      "winConditions": "Finish facing your partner before they touch either hand."
+    }
+  ]
+}

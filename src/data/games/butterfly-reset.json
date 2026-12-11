@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Butterfly Reset",
+  "description": "Rebuild your seated position after one butterfly hook is lost.",
+  "tags": ["No-Gi", "Butterfly Guard", "Open Guard", "Continuous"],
+  "publishedAt": "2026-11-29T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Seated Player",
+      "startingCondition": "Start in butterfly guard facing a kneeling partner, with both feet inside their legs.",
+      "tasks": "When your partner clears one foot, sit square and put that foot back inside. Reset on the other side.",
+      "winConditions": "Rebuild both sides without lying flat.",
+      "constraints": "Use the hooks as light contact points; do not lift your partner."
+    },
+    {
+      "name": "Kneeling Player",
+      "startingCondition": "Kneel in front of your partner's seated guard.",
+      "tasks": "Shift one knee away from a hook, then return to a square position so your partner can reset.",
+      "constraints": "Shift at walking pace and keep your torso upright."
+    }
+  ]
+}

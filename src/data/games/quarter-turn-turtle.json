@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Quarter-Turn Turtle",
+  "description": "Recover a face-to-face orientation from a turtle start without rushing.",
+  "tags": ["No-Gi", "Turtle", "Escape", "Frames"],
+  "publishedAt": "2026-12-04T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Turning Player",
+      "startingCondition": "Start on your hands and knees with your partner kneeling beside you, not leaning on you.",
+      "tasks": "Turn a quarter turn toward your partner and finish seated with your knees pointing toward them.",
+      "winConditions": "Finish facing your partner twice, once from each side.",
+      "constraints": "Reset if either partner starts to load the other's back or neck."
+    },
+    {
+      "name": "Tracking Partner",
+      "startingCondition": "Kneel to one side with your hands off your partner.",
+      "tasks": "Move just enough to stay on the same side as your partner turns.",
+      "winConditions": "Stay beside the same shoulder until your partner sits.",
+      "constraints": "No grips or weight on your partner."
+    }
+  ]
+}

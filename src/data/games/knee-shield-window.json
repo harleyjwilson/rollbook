@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/game.schema.json",
+  "title": "Knee Shield Window",
+  "description": "Use light resistance to find a comfortable knee shield and recover it when the angle changes.",
+  "tags": ["No-Gi", "Half Guard", "Frames"],
+  "publishedAt": "2026-11-22T12:00:00Z",
+  "instructions": [
+    {
+      "name": "Shield Player",
+      "startingCondition": "Start on your side in half guard with your top knee between you and your kneeling partner.",
+      "tasks": "Keep a comfortable gap between your chests. Rebuild the gap if your partner changes angle.",
+      "winConditions": "Recover the shield twice in a round."
+    },
+    {
+      "name": "Top Partner",
+      "startingCondition": "Start upright in kneeling half guard with your hands free.",
+      "tasks": "Change your angle slowly and pause when the shield shifts so your partner has time to respond.",
+      "constraints": "Keep your weight on your own knees and feet. Do not press into the knee."
+    }
+  ]
+}
